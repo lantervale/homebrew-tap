@@ -1,9 +1,9 @@
 cask "light" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.2.14"
-  sha256 arm:   "3789aae2fa3e11f9c457cffac0b8c9195e340b2b3d88cb530ec36730e9821fe8",
-         intel: "6e6807fef7ae16f434519dd652dd46c5eb4fdcb18bd883959b13404cb6c67b45"
+  version "0.2.15"
+  sha256 arm:   "a0e887b68a0735ab88a62d1064758ebab818cbd592dddbe481893008741ac7eb",
+         intel: "397be400144191eaec0dd26b01ef9117aa528050303350e6db4b83efa44217d8"
 
   url "https://github.com/lantervale/light/releases/download/v#{version}/light_#{version}_darwin_#{arch}.dmg"
   name "light"
